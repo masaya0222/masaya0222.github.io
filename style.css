@@ -75,32 +75,44 @@ a:hover{ color: var(--heading); }
   gap: 32px;
 }
 
-/* JP / EN language switcher */
+/* JP | EN language switcher: a pill toggle, the current language filled in */
 .lang-switch{
   display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 14px;
-  color: rgba(0,0,0,0.35);
+  flex-shrink: 0;
+  border: 1.5px solid var(--heading);
+  border-radius: 999px;
+  overflow: hidden;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
   white-space: nowrap;
 }
-.lang-switch a{
-  text-decoration: none;
-  color: rgba(0,0,0,0.6);
-}
-.lang-switch a:hover{ color: rgba(0,0,0,1); }
+.lang-switch a,
 .lang-switch .current{
-  font-weight: 700;
-  color: rgba(0,0,0,0.87);
+  padding: 5px 14px;
+  line-height: 1.3;
+  text-decoration: none;
+}
+.lang-switch a{
+  color: var(--heading);
+  transition: background-color 0.15s;
+}
+.lang-switch a:hover{
+  color: var(--heading);
+  background: rgba(55,71,79,0.12);
+}
+.lang-switch .current{
+  background: var(--heading);
+  color: #fff;
 }
 
 .topbar.scrolled .brand,
-.topbar.scrolled .nav a,
-.topbar.scrolled .lang-switch a{ color: rgba(255,255,255,0.85); }
-.topbar.scrolled .nav a:hover,
-.topbar.scrolled .lang-switch a:hover,
-.topbar.scrolled .lang-switch .current{ color: #fff; }
-.topbar.scrolled .lang-switch{ color: rgba(255,255,255,0.5); }
+.topbar.scrolled .nav a{ color: rgba(255,255,255,0.85); }
+.topbar.scrolled .nav a:hover{ color: #fff; }
+.topbar.scrolled .lang-switch{ border-color: #fff; }
+.topbar.scrolled .lang-switch a{ color: #fff; }
+.topbar.scrolled .lang-switch a:hover{ color: #fff; background: rgba(255,255,255,0.18); }
+.topbar.scrolled .lang-switch .current{ background: #fff; color: var(--bar-dark); }
 
 /* Title */
 .hero{
