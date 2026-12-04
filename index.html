@@ -1,10 +1,13 @@
 <!doctype html>
-<html lang="ja">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="description" content="Masaya Hagai / 羽飼雅也 - Personal webpage" />
   <title>Masaya Hagai</title>
+  <link rel="alternate" hreflang="en" href="https://masaya0222.github.io/" />
+  <link rel="alternate" hreflang="ja" href="https://masaya0222.github.io/ja/" />
+  <link rel="alternate" hreflang="x-default" href="https://masaya0222.github.io/" />
   <link rel="icon" href="assets/logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,13 +20,20 @@
       <img class="brand-logo" src="assets/logo.jpg" alt="" />
       <span class="brand-name">Masaya Hagai</span>
     </a>
-    <nav class="nav">
-      <a href="#education">Education</a>
-      <a href="#publications">Publications</a>
-      <a href="#presentations">Presentations</a>
-      <a href="#experience">Experience</a>
-      <a href="#awards">Awards</a>
-    </nav>
+    <div class="topbar-right">
+      <nav class="nav">
+        <a href="#education">Education</a>
+        <a href="#publications">Publications</a>
+        <a href="#presentations">Presentations</a>
+        <a href="#experience">Experience</a>
+        <a href="#awards">Awards</a>
+      </nav>
+      <div class="lang-switch" aria-label="Language">
+        <a href="ja/" hreflang="ja" lang="ja">JP</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <span class="current" aria-current="page">EN</span>
+      </div>
+    </div>
   </header>
 
   <div class="hero" id="top">
@@ -47,11 +57,11 @@
     <section id="education">
       <h2>Education</h2>
       <ul class="timeline">
-        <li><span class="time">Oct 2026 – present</span><span class="desc">学振PD (学振DCからの切り替え)</span></li>
-        <li><span class="time">Apr 2024 – Sep 2026</span><span class="desc">名古屋大学大学院理学研究科理学専攻物質生命化学領域 / 博士課程</span></li>
-        <li><span class="time">Apr 2022 – Mar 2024</span><span class="desc">名古屋大学大学院理学研究科理学専攻物質生命化学領域 / 修士課程</span></li>
-        <li><span class="time">Apr 2018 – Mar 2022</span><span class="desc">名古屋大学理学部化学科</span></li>
-        <li><span class="time">Apr 2015 – Mar 2018</span><span class="desc">愛知県立明和高等学校</span></li>
+        <li><span class="time">Oct 2026 – present</span><span class="desc">JSPS Research Fellow (PD), transferred from DC1</span></li>
+        <li><span class="time">Apr 2024 – Sep 2026</span><span class="desc">Ph.D. course, Graduate School of Science, Nagoya University (Division of Material and Life Chemistry)</span></li>
+        <li><span class="time">Apr 2022 – Mar 2024</span><span class="desc">Master's course, Graduate School of Science, Nagoya University (Division of Material and Life Chemistry)</span></li>
+        <li><span class="time">Apr 2018 – Mar 2022</span><span class="desc">Department of Chemistry, School of Science, Nagoya University</span></li>
+        <li><span class="time">Apr 2015 – Mar 2018</span><span class="desc">Aichi Prefectural Meiwa High School</span></li>
       </ul>
     </section>
 
@@ -107,17 +117,17 @@
       <h2>Presentations</h2>
       <ul class="entries">
         <li><span class="me">M. Hagai</span>, J. Sun, J. H. Lee, K. J. Fujimoto, S. Yamaguchi, T. Yasuda, T. Yanai, “Theory-Driven Discovery of Boron-Free Blue TADF Emitters through Exhaustive Chemical-Space Enumeration and Graph Neural Network Screening”, 18th International Congress on Quantum Chemistry (ICQC), Berkeley, California, USA, June 2026 (Poster)</li>
-        <li><span class="me">M. Hagai</span>, K. J. Fujimoto, T. Yanai, T. Yasuda, “Exploring the chemical space of boron-free narrowband blue MR-TADF emitters with machine learning”, Itami-ASPIRE CoMBiS kickoff symposium, 埼玉県和光市, 2026年3月 (Poster)</li>
-        <li><span class="me">羽飼雅也</span>, 鈴木雄太, 村田智也, 栗田修平, 「大規模言語モデルを用いた新規量子化学計算手法の自動開発」, 第3回AIロボット駆動科学シンポジウム, 東京都有明, 2025年12月 (Poster)</li>
-        <li><span class="me">羽飼雅也</span>, 藤本和宏, 柳井毅, 「スピン軌道相互作用の解析核座標微分の開発とRISC速度定数への影響」, 分子科学討論会, 広島県広島市, 2025年9月 (Poster)</li>
-        <li><span class="me">羽飼雅也</span>, 藤本和宏, 柳井毅, “Development of SOC analytical nuclear gradients and evaluation of their impact on RISC rate constants”, 理論化学若手セミナー, 福岡県九州大学伊都キャンパス, 2025年7月 (Poster)</li>
+        <li><span class="me">M. Hagai</span>, K. J. Fujimoto, T. Yanai, T. Yasuda, “Exploring the chemical space of boron-free narrowband blue MR-TADF emitters with machine learning”, Itami-ASPIRE CoMBiS kickoff symposium, Wako, Saitama, Japan, March 2026 (Poster)</li>
+        <li><span class="me">M. Hagai</span>, Y. Suzuki, T. Murata, S. Kurita, “Automated development of new quantum chemistry methods using large language models”, 3rd Symposium on AI and Robot-Driven Science, Ariake, Tokyo, Japan, December 2025 (Poster)</li>
+        <li><span class="me">M. Hagai</span>, K. J. Fujimoto, T. Yanai, “Development of analytical nuclear derivatives of spin–orbit coupling and their impact on RISC rate constants”, Annual Meeting of Japan Society for Molecular Science, Hiroshima, Japan, September 2025 (Poster)</li>
+        <li><span class="me">M. Hagai</span>, K. J. Fujimoto, T. Yanai, “Development of SOC analytical nuclear gradients and evaluation of their impact on RISC rate constants”, Young Researchers' Seminar on Theoretical Chemistry, Ito Campus, Kyushu University, Fukuoka, Japan, July 2025 (Poster)</li>
         <li><span class="me">M. Hagai</span>, K. J. Fujimoto, T. Yanai, “Development of SOC analytical nuclear gradients and evaluation of their impact on RISC rate constants”, International IRCCS-ILR-IRTG Symposium on “Cutting-Edge Synthesis and Functional Materials”, Nagoya, Japan, June 2025 (Poster)</li>
         <li><span class="me">M. Hagai</span>, N. Inai, T. Yasuda, K. J. Fujimoto, T. Yanai, “Accurate rate calculation method of reverse intersystem crossing for TADF materials”, 12th Singapore International Chemistry Conference (SICC-12), Singapore, December 2024 (Poster)</li>
-        <li><span class="me">羽飼雅也</span>, 稲井直人, 安田琢麿, 藤本和宏, 柳井毅, 「複数のスピン振電相互作用間の協奏的効果を考慮した逆項間交差速度計算法の開発」, 第26回理論化学討論会, 茨城県 筑波大学, 2024年5月 (口頭)</li>
-        <li><span class="me">羽飼雅也</span>, 稲井直人, 安田琢麿, 藤本和宏, 柳井毅, 「新規有機EL発光分子の創出に向けた逆項間交差速度計算法の開発」, 学際統合物質科学研究機構(IRCCS)成果報告会, 福岡県春日市, 2024年2月 (ポスター)</li>
-        <li><span class="me">羽飼雅也</span>, 「新規有機EL発光分子の創出に向けた逆項間交差速度計算法の開発」, 理論化学若手セミナー, 京都府 京都大学吉田キャンパス, 2023年7月 (口頭)</li>
-        <li><span class="me">羽飼雅也</span>, 稲井直人, 安田琢麿, 藤本和宏, 柳井毅, 「熱的振動相関関数理論に基づく反応速度計算法の開発」, 学際統合物質科学研究機構(IRCCS)成果報告会, 京都府宇治市, 2023年2月 (ポスター)</li>
-        <li><span class="me">羽飼雅也</span>, 杉山磨人, 津田宏治, 柳井毅, 「ニューラルネット符号化を用いた分子波動関数計算を行う量子アルゴリズムの開発」, 分子科学討論会, 神奈川県横浜市, 2022年9月 (口頭)</li>
+        <li><span class="me">M. Hagai</span>, N. Inai, T. Yasuda, K. J. Fujimoto, T. Yanai, “Development of a reverse intersystem crossing rate calculation method accounting for concerted effects among multiple spin-vibronic interactions”, 26th Symposium on Theoretical Chemistry, University of Tsukuba, Ibaraki, Japan, May 2024 (Oral)</li>
+        <li><span class="me">M. Hagai</span>, N. Inai, T. Yasuda, K. J. Fujimoto, T. Yanai, “Development of a reverse intersystem crossing rate calculation method toward novel OLED emitters”, IRCCS Annual Research Meeting, Kasuga, Fukuoka, Japan, February 2024 (Poster)</li>
+        <li><span class="me">M. Hagai</span>, “Development of a reverse intersystem crossing rate calculation method toward novel OLED emitters”, Young Researchers' Seminar on Theoretical Chemistry, Yoshida Campus, Kyoto University, Kyoto, Japan, July 2023 (Oral)</li>
+        <li><span class="me">M. Hagai</span>, N. Inai, T. Yasuda, K. J. Fujimoto, T. Yanai, “Development of a reaction rate calculation method based on thermal vibration correlation function theory”, IRCCS Annual Research Meeting, Uji, Kyoto, Japan, February 2023 (Poster)</li>
+        <li><span class="me">M. Hagai</span>, M. Sugiyama, K. Tsuda, T. Yanai, “Development of a quantum algorithm for molecular wavefunction calculations using neural network encoding”, Annual Meeting of Japan Society for Molecular Science, Yokohama, Kanagawa, Japan, September 2022 (Oral)</li>
         <li><span class="me">M. Hagai</span>, M. Sugiyama, K. Tsuda, T. Yanai, “Artificial Neural Network Encoding of Molecular Wavefunction as Quantum Algorithm”, 12th Triennial Congress of the World Association of Theoretical and Computational Chemists (WATOC), Vancouver, Canada, July 2022 (Poster)</li>
       </ul>
     </section>
@@ -125,12 +135,12 @@
     <section id="experience">
       <h2>Work / Research experience</h2>
       <ul class="timeline">
-        <li><span class="time">Sep 2025 – Dec 2025</span><span class="desc">Internship (3 month) at Toyota Motor corporation, 「材料研究のためのAI（AI for Materials）に関する研究」</span></li>
+        <li><span class="time">Sep 2025 – Dec 2025</span><span class="desc">Internship (3 month) at Toyota Motor corporation, “Research on AI for Materials”</span></li>
         <li><span class="time">Mar 2025 – May 2025</span><span class="desc">Exchange student, Theoretische Organische Chemie, Münster University, Germany (Prof. Johannes Neugebauer)</span></li>
         <li><span class="time">Oct 2021 – Sep 2025</span><span class="desc">Part-time employee at Fixstars Inc.</span></li>
-        <li><span class="time">Aug 2023 – Sep 2023</span><span class="desc">Internship (7 week) at Preferred Networks Inc., 「励起状態Neural Network Potentialの開発」</span></li>
-        <li><span class="time">Jul 2021 – Aug 2021</span><span class="desc">Internship (3 week) at Fixstars Inc., 「GPU・CUDAを用いた電子ダイナミクス計算プログラムSALMONの高速化」</span></li>
-        <li><span class="time">Aug 2019</span><span class="desc">分子科学研究所 夏の体験入学</span></li>
+        <li><span class="time">Aug 2023 – Sep 2023</span><span class="desc">Internship (7 week) at Preferred Networks Inc., “Development of excited-state neural network potentials”</span></li>
+        <li><span class="time">Jul 2021 – Aug 2021</span><span class="desc">Internship (3 week) at Fixstars Inc., “Acceleration of the electron dynamics code SALMON using GPU/CUDA”</span></li>
+        <li><span class="time">Aug 2019</span><span class="desc">Summer research program, Institute for Molecular Science (IMS)</span></li>
         <li><span class="time">Mar 2019 – Apr 2019</span><span class="desc">Part-time employee at Qunasys Inc.</span></li>
       </ul>
     </section>
@@ -138,19 +148,19 @@
     <section id="awards">
       <h2>Awards / Honors</h2>
       <ul class="timeline">
-        <li><span class="time">Sep 2025</span><span class="desc">第19回分子科学討論会2025 優秀ポスター賞</span></li>
-        <li><span class="time">Aug 2024</span><span class="desc">赤崎学生奨励賞 (副賞 100,000 yen)</span></li>
-        <li><span class="time">Apr 2024 – Sep 2026</span><span class="desc">日本学術振興会 特別研究員 DC1 (200,000 yen/month) <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-24KJ1295/" target="_blank" rel="noopener">Link</a></span></li>
-        <li><span class="time">Mar 2024</span><span class="desc">名古屋大学 大学院理学研究科 顕彰</span></li>
-        <li><span class="time">Mar 2024</span><span class="desc">名古屋大学 大学院理学研究科 優秀学位論文賞</span></li>
-        <li><span class="time">Apr 2023</span><span class="desc">名古屋大学 融合フロンティアフェローシップ量子科学分野 採用内定</span></li>
-        <li><span class="time">Apr 2022 – Mar 2024</span><span class="desc">新日本奨学財団 (60,000 yen/month)</span></li>
-        <li><span class="time">Oct 2020 – Mar 2024</span><span class="desc">服部国際奨学財団 (100,000 yen/month)</span></li>
-        <li><span class="time">Mar 2022</span><span class="desc">名古屋大学総長顕彰 (副賞 100,000 yen)</span></li>
-        <li><span class="time">Mar 2022</span><span class="desc">名古屋大学理学部長顕彰 (副賞 50,000 yen, GPA: 4.21/4.30)</span></li>
-        <li><span class="time">Sep 2020</span><span class="desc">名古屋大学理学部奨励賞 (副賞 2,000 yen)</span></li>
-        <li><span class="time">Apr 2018</span><span class="desc">名古屋大学理学部首席入学</span></li>
-        <li><span class="time">Mar 2018</span><span class="desc">日本化学会東海支部 化学グランプリ東海支部長賞</span></li>
+        <li><span class="time">Sep 2025</span><span class="desc">Excellent Poster Award, 19th Annual Meeting of Japan Society for Molecular Science (2025)</span></li>
+        <li><span class="time">Aug 2024</span><span class="desc">Akasaki Student Encouragement Award (100,000 yen)</span></li>
+        <li><span class="time">Apr 2024 – Sep 2026</span><span class="desc">JSPS Research Fellowship for Young Scientists (DC1) (200,000 yen/month) <a href="https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24KJ1295/" target="_blank" rel="noopener">Link</a></span></li>
+        <li><span class="time">Mar 2024</span><span class="desc">Commendation, Graduate School of Science, Nagoya University</span></li>
+        <li><span class="time">Mar 2024</span><span class="desc">Outstanding Thesis Award, Graduate School of Science, Nagoya University</span></li>
+        <li><span class="time">Apr 2023</span><span class="desc">Accepted to the Nagoya University Interdisciplinary Frontier Fellowship (Quantum Science)</span></li>
+        <li><span class="time">Apr 2022 – Mar 2024</span><span class="desc">Shin-Nihon Scholarship Foundation (60,000 yen/month)</span></li>
+        <li><span class="time">Oct 2020 – Mar 2024</span><span class="desc">Hattori International Scholarship Foundation (100,000 yen/month)</span></li>
+        <li><span class="time">Mar 2022</span><span class="desc">Nagoya University President's Award (100,000 yen)</span></li>
+        <li><span class="time">Mar 2022</span><span class="desc">Dean's Award, School of Science, Nagoya University (50,000 yen, GPA: 4.21/4.30)</span></li>
+        <li><span class="time">Sep 2020</span><span class="desc">Encouragement Award, School of Science, Nagoya University (2,000 yen)</span></li>
+        <li><span class="time">Apr 2018</span><span class="desc">Top-ranked entrant, School of Science, Nagoya University</span></li>
+        <li><span class="time">Mar 2018</span><span class="desc">Tokai Branch Chair's Award, Chemistry Grand Prix, The Chemical Society of Japan</span></li>
       </ul>
     </section>
   </main>
@@ -167,6 +177,11 @@
     const updateTopbar = () => topbar.classList.toggle("scrolled", window.scrollY > 0);
     window.addEventListener("scroll", updateTopbar, { passive: true });
     updateTopbar();
+
+    // Stay on the same section when switching language
+    document.querySelectorAll(".lang-switch a").forEach(a => {
+      a.addEventListener("click", () => { a.hash = location.hash; });
+    });
   </script>
 </body>
 </html>

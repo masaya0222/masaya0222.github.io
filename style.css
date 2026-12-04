@@ -69,9 +69,38 @@ a:hover{ color: var(--heading); }
 }
 .nav a:hover{ color: rgba(0,0,0,1); }
 
+.topbar-right{
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+/* JP / EN language switcher */
+.lang-switch{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: rgba(0,0,0,0.35);
+  white-space: nowrap;
+}
+.lang-switch a{
+  text-decoration: none;
+  color: rgba(0,0,0,0.6);
+}
+.lang-switch a:hover{ color: rgba(0,0,0,1); }
+.lang-switch .current{
+  font-weight: 700;
+  color: rgba(0,0,0,0.87);
+}
+
 .topbar.scrolled .brand,
-.topbar.scrolled .nav a{ color: rgba(255,255,255,0.85); }
-.topbar.scrolled .nav a:hover{ color: #fff; }
+.topbar.scrolled .nav a,
+.topbar.scrolled .lang-switch a{ color: rgba(255,255,255,0.85); }
+.topbar.scrolled .nav a:hover,
+.topbar.scrolled .lang-switch a:hover,
+.topbar.scrolled .lang-switch .current{ color: #fff; }
+.topbar.scrolled .lang-switch{ color: rgba(255,255,255,0.5); }
 
 /* Title */
 .hero{
@@ -141,6 +170,13 @@ h2{
 .entries li{ margin-top: 14px; }
 .me{ font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 
+/* Japanese page: Japanese title font and room for longer dates like 2025年10月 – 2025年12月 */
+html[lang="ja"] .title{
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Arial, sans-serif;
+  letter-spacing: 4px;
+}
+html[lang="ja"] .timeline li{ grid-template-columns: 190px 1fr; }
+
 .footer{
   padding: 32px 0 40px;
   color: var(--muted);
@@ -149,13 +185,17 @@ h2{
 }
 .footer p{ margin: 0; }
 
-@media (max-width: 720px){
+@media (max-width: 860px){
   .nav{ display: none; }
+}
+
+@media (max-width: 720px){
   .hero{ padding: calc(var(--bar-height) + 24px) 16px 32px; }
   .title{ font-size: 40px; }
   .profile-grid{ grid-template-columns: 1fr; gap: 16px; }
   .avatar{ width: 120px; }
   .profile-info .subtitle{ font-size: 18px; }
-  .timeline li{ grid-template-columns: 1fr; gap: 0; }
+  .timeline li,
+  html[lang="ja"] .timeline li{ grid-template-columns: 1fr; gap: 0; }
   .time{ color: var(--muted); }
 }
